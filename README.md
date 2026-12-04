@@ -7,6 +7,7 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1512-number-of-good-pairs](https://github.com/prakharkumar2610-jpg/C-Codes-Prakhar/tree/main/1512-number-of-good-pairs/) | Easy |
+| [1929-concatenation-of-array](https://github.com/prakharkumar2610-jpg/C-Codes-Prakhar/tree/main/1929-concatenation-of-array/) | Easy |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -19,4 +20,8 @@ Collection of LeetCode questions to ace the coding interview! - Created using [L
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1512-number-of-good-pairs](https://github.com/prakharkumar2610-jpg/C-Codes-Prakhar/tree/main/1512-number-of-good-pairs/) | Easy |
+## Simulation
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1929-concatenation-of-array](https://github.com/prakharkumar2610-jpg/C-Codes-Prakhar/tree/main/1929-concatenation-of-array/) | Easy |
 <!---LeetCode Topics End-->
